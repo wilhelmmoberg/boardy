@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-git --use-npm)",
+      "Bash(where node)",
+      "Bash(where npm)",
+      "Bash(echo \"PATH: $PATH\")",
+      "Bash(cmd.exe /c \"node --version 2>&1 && npm --version 2>&1 && where node 2>&1\")",
+      "Bash(cmd.exe /c \"node --version\")",
+      "Bash(cmd.exe /c \"npm --version\")",
+      "Bash(cmd.exe /c \"where node\")",
+      "Bash(powershell.exe -NoProfile -Command \"node --version; npm --version; \\(Get-Command node -ErrorAction SilentlyContinue\\).Source\")",
+      "Bash(powershell.exe -NoProfile -Command \"Get-ChildItem ''C:\\\\Program Files\\\\nodejs'' -ErrorAction SilentlyContinue; Get-ChildItem ''C:\\\\Program Files \\(x86\\)\\\\nodejs'' -ErrorAction SilentlyContinue; Get-ChildItem ''C:\\\\Users\\\\WilhelmMoberg\\\\AppData\\\\Local\\\\nvm'' -ErrorAction SilentlyContinue; Get-ChildItem ''C:\\\\Users\\\\WilhelmMoberg\\\\.nvm'' -ErrorAction SilentlyContinue; Get-ChildItem ''C:\\\\nvm'' -ErrorAction SilentlyContinue\")",
+      "Bash(powershell.exe -NoProfile -Command \"Get-ChildItem ''C:\\\\Program Files'' | Select-Object Name\")",
+      "Bash(powershell.exe -NoProfile -Command \"winget --version\")",
+      "Bash(powershell.exe -NoProfile -Command \"winget install OpenJS.NodeJS.LTS --accept-package-agreements --accept-source-agreements --silent\")",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(node --version)",
+      "Bash(npm --version)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-git --use-npm --yes)",
+      "Read(//c/Users/WilhelmMoberg/Desktop/**)",
+      "Bash(npx create-next-app@latest boardy --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-git --use-npm --yes)",
+      "Read(//c/Users/WilhelmMoberg/AppData/Local/Temp/**)",
+      "Bash(npx create-next-app@latest boardy-app --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-git --use-npm --yes)",
+      "Bash(npm install @supabase/supabase-js @supabase/ssr openai googleapis react-dropzone date-fns lucide-react)",
+      "Bash(npx shadcn@latest init --defaults --base-color slate)",
+      "Bash(npx shadcn@latest init --defaults)"
+    ]
+  }
+}
